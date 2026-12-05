@@ -1,0 +1,16 @@
+CustomerID,TenureMonths,SubscriptionType,MonthlyCharges,ContractType,SupportTickets,Churn,ChurnRiskScore,RiskLevel,RiskReasons,CustomerSegment
+CUST-1001,12,Basic,49.99,Month-to-Month,3,Yes,50,Medium,Relatively short tenure (7–12 months); Month-to-month contract; Some support activity (2–3 tickets),Needs attention
+CUST-1002,24,Pro,79.99,One Year,1,No,0,Low,No major rule-based warning signals,Loyal / stable
+CUST-1003,6,Basic,49.99,Month-to-Month,5,Yes,80,High,Short tenure (6 months or less); Month-to-month contract; High support-ticket count (4 or more),High-risk / already churned
+CUST-1004,36,Enterprise,149.99,Two Year,0,No,10,Low,Higher monthly charges (100 or more),Loyal / stable
+CUST-1005,8,Pro,79.99,Month-to-Month,4,Yes,65,High,Relatively short tenure (7–12 months); Month-to-month contract; High support-ticket count (4 or more),High-risk / already churned
+CUST-1006,18,Basic,49.99,One Year,2,No,10,Low,Some support activity (2–3 tickets),Low-risk / developing
+CUST-1007,3,Basic,49.99,Month-to-Month,6,Yes,80,High,Short tenure (6 months or less); Month-to-month contract; High support-ticket count (4 or more),High-risk / already churned
+CUST-1008,48,Enterprise,149.99,Two Year,1,No,10,Low,Higher monthly charges (100 or more),Loyal / stable
+CUST-1009,15,Pro,79.99,One Year,2,No,10,Low,Some support activity (2–3 tickets),Low-risk / developing
+CUST-1010,4,Basic,49.99,Month-to-Month,4,Yes,80,High,Short tenure (6 months or less); Month-to-month contract; High support-ticket count (4 or more),High-risk / already churned
+CUST-1011,30,Enterprise,149.99,Two Year,0,No,10,Low,Higher monthly charges (100 or more),Loyal / stable
+CUST-1012,14,Pro,79.99,Month-to-Month,3,Yes,35,Medium,Month-to-month contract; Some support activity (2–3 tickets),Needs attention
+CUST-1013,22,Basic,49.99,One Year,1,No,0,Low,No major rule-based warning signals,Low-risk / developing
+CUST-1014,2,Basic,49.99,Month-to-Month,5,Yes,80,High,Short tenure (6 months or less); Month-to-month contract; High support-ticket count (4 or more),High-risk / already churned
+CUST-1015,40,Enterprise,149.99,Two Year,1,No,10,Low,Higher monthly charges (100 or more),Loyal / stable
